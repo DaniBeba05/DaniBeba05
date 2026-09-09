@@ -1,4 +1,4 @@
-## Hola 👋
+## Hola mi nombre es Daniel Bernal 👋
 
 Soy estudiante de Informática con interés por el mundo de la tecnología y el desarrollo software. Durante mi formación he trabajado con diferentes lenguajes de programación entre ellos C++, Pyhton y Java, además de haber adquirido conocimientos en otras áreas relacionadas con la informática.
 
