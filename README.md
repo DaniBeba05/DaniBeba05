@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hola 👋
+
+Estudiante de Informática con interés por el mundo de la tecnología y el desarrollo software. Durante mi formación he trabajado con diferentes lenguajes de programación entre ellos C++, Pyhton y Java, además de haber adquirido conocimientos en otras áreas relacionadas con la informática.
+
+Me considero una persona con ganas de aprender, seguir mejorando mis habilidades y adquirir experiencia en un entorno profesional. Actualmente estoy explorando diferentes áreas de la informática para descubrir en cuál me gustaría especializarme en el futuro.
 
 <!--
 **DaniBeba05/DaniBeba05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
